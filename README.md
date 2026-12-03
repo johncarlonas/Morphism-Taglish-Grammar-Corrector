@@ -3,7 +3,7 @@
 A Taglish (Filipino–English code-switched) grammar correction project built as a final requirement for the **Natural Language Processing** course at CSPC.
 
 Try our App!
-https://morphism-ebon.vercel.app/
+https://trymorphism.vercel.app/
 
 This repository contains three main parts:
 
